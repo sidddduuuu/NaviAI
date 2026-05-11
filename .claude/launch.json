@@ -1,0 +1,26 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "server",
+      "runtimeExecutable": "C:\\Program Files\\nodejs\\node.exe",
+      "runtimeArgs": ["../node_modules/ts-node-dev/lib/bin.js", "--respawn", "--transpile-only", "src/index.ts"],
+      "cwd": "server",
+      "port": 3001
+    },
+    {
+      "name": "client",
+      "runtimeExecutable": "C:\\Program Files\\nodejs\\node.exe",
+      "runtimeArgs": ["../node_modules/vite/bin/vite.js"],
+      "cwd": "client",
+      "port": 5173
+    },
+    {
+      "name": "vdc-landing",
+      "runtimeExecutable": "C:\\Program Files\\nodejs\\node.exe",
+      "runtimeArgs": ["node_modules/vite/bin/vite.js"],
+      "cwd": "C:\\aidoos\\vdc-landing",
+      "port": 5174
+    }
+  ]
+}

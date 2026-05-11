@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Gulf of Aden / Somalia Basin",
+    "type": "piracy",
+    "severity": "high",
+    "polygon": {
+      "type": "Polygon",
+      "coordinates": [[[43.0, 11.0], [51.0, 11.0], [51.0, 15.5], [58.0, 15.5], [58.0, 22.0], [55.0, 25.0], [43.0, 16.0], [43.0, 11.0]]]
+    },
+    "mitigation": "Implement BMP5 anti-piracy measures. Register with UKMTO/MSCHOA. Increase speed to 18+ knots through the area. Activate AIS transponder. Deploy razor wire and water cannons. Consider armed security escort."
+  },
+  {
+    "name": "Gulf of Guinea",
+    "type": "piracy",
+    "severity": "high",
+    "polygon": {
+      "type": "Polygon",
+      "coordinates": [[[-5.0, -1.0], [10.0, -1.0], [10.0, 7.0], [-5.0, 7.0], [-5.0, -1.0]]]
+    },
+    "mitigation": "Implement MDAT-GoG reporting. Maintain 24-hour watch with extra lookouts. Keep all external doors and hatches locked. Report to Maritime Domain Awareness for Trade Gulf of Guinea. Consider armed security."
+  },
+  {
+    "name": "Strait of Malacca (Southern)",
+    "type": "piracy",
+    "severity": "medium",
+    "polygon": {
+      "type": "Polygon",
+      "coordinates": [[[100.0, 0.5], [104.5, 0.5], [104.5, 2.0], [100.0, 3.5], [100.0, 0.5]]]
+    },
+    "mitigation": "Increase vigilance during nighttime transit. Maintain extra lookouts. Secure all access points. Report suspicious activity to Singapore VTIS or local coast guard."
+  },
+  {
+    "name": "Strait of Hormuz",
+    "type": "conflict",
+    "severity": "high",
+    "polygon": {
+      "type": "Polygon",
+      "coordinates": [[[54.0, 25.0], [57.5, 25.0], [57.5, 27.5], [54.0, 27.5], [54.0, 25.0]]]
+    },
+    "mitigation": "Monitor NAVAREA IX warnings. Follow TSS strictly. Maintain radio watch on VHF 16 and local port channels. Keep AIS active. Avoid Iranian territorial waters unless authorized. Register with UKMTO."
+  },
+  {
+    "name": "Red Sea / Bab el-Mandeb",
+    "type": "conflict",
+    "severity": "high",
+    "polygon": {
+      "type": "Polygon",
+      "coordinates": [[[42.0, 12.0], [44.0, 12.0], [44.0, 15.0], [42.0, 15.0], [42.0, 12.0]]]
+    },
+    "mitigation": "Monitor NAVAREA VIII and IX warnings. Maintain maximum safe speed. Keep AIS active. Follow coalition naval force guidance. Consider alternative routing via Cape of Good Hope for high-value cargo."
+  },
+  {
+    "name": "South China Sea (Disputed Zone)",
+    "type": "conflict",
+    "severity": "medium",
+    "polygon": {
+      "type": "Polygon",
+      "coordinates": [[[110.0, 5.0], [118.0, 5.0], [118.0, 18.0], [110.0, 18.0], [110.0, 5.0]]]
+    },
+    "mitigation": "Monitor NAVAREA XI warnings. Avoid disputed reef areas. Maintain planned route and speed. Keep AIS active at all times. Monitor VHF 16 for naval communications."
+  },
+  {
+    "name": "Black Sea",
+    "type": "conflict",
+    "severity": "high",
+    "polygon": {
+      "type": "Polygon",
+      "coordinates": [[[28.0, 41.0], [42.0, 41.0], [42.0, 47.0], [28.0, 47.0], [28.0, 41.0]]]
+    },
+    "mitigation": "Check latest NAVAREA III warnings. Route may be subject to military restrictions. Contact local authorities before transit. Consider mine threat - follow swept channels only. War risk insurance may be required."
+  },
+  {
+    "name": "Sulu-Celebes Sea",
+    "type": "piracy",
+    "severity": "medium",
+    "polygon": {
+      "type": "Polygon",
+      "coordinates": [[[117.0, 4.0], [127.0, 4.0], [127.0, 8.0], [117.0, 8.0], [117.0, 4.0]]]
+    },
+    "mitigation": "Use designated transit corridors. Coordinate with Philippine, Malaysian, and Indonesian navies. Maintain extra lookouts. Avoid nighttime transit if possible. Report to ReCAAP ISC."
+  }
+]
